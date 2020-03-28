@@ -6,3 +6,6 @@ Buka cmd Kemudian mendownload Angular CLI dengan menggunakan perintah npm instal
 ![instal anguler](https://user-images.githubusercontent.com/62327341/77817673-6f082e80-70ff-11ea-8868-aa00580c0df8.png)
 3. setelah itu membuat sebuah folder dengan nama tekweb1800016001, dengan perintah ng new tekweb1800016001.
 [3](https://user-images.githubusercontent.com/62327341/77817772-3e74c480-7100-11ea-93bd-e87050eab3eb.png)
+4. Untuk melihat folder dengan perintah cd tekweb1800016062, kemudian ketik perintah ng serve.
+
+5. Setelah semuanya selesai semua, selanjutnya kita membuka Browser dengan menulis http://localhost:4200/
