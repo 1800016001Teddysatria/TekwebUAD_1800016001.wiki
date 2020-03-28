@@ -2,4 +2,5 @@
 1. Buatlah project dengan nama "halamamn-utama/html. hasil :
 ![1](https://user-images.githubusercontent.com/62327341/77817651-2781a280-70ff-11ea-98f7-f2c2d57d5a72.png)
 2. langkah-langkah pengerjaan Instalasi Angular
+Buka cmd Kemudian mendownload Angular CLI dengan menggunakan perintah npm install -g @angular/cli pada cmd lalu tunggu sehingga seperti di bawah.
 ![instal anguler](https://user-images.githubusercontent.com/62327341/77817673-6f082e80-70ff-11ea-8868-aa00580c0df8.png)
