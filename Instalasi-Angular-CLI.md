@@ -2,5 +2,6 @@
 1. Buatlah project dengan nama "halamamn-utama/html. hasil :
 ![1](https://user-images.githubusercontent.com/62327341/77817651-2781a280-70ff-11ea-98f7-f2c2d57d5a72.png)
 2. langkah-langkah pengerjaan Instalasi Angular
-Buka cmd Kemudian mendownload Angular CLI dengan menggunakan perintah npm install -g @angular/cli pada cmd lalu tunggu sehingga seperti di bawah.
+Buka cmd Kemudian mendownload Angular CLI dengan menggunakan perintah npm install -g @angular/cli pada cmd lalu tunggu sehingga seperti di bawah, Ketika sudah terdownload kita cek versi Angular CLI dengan perintah np --version pada cmd .
 ![instal anguler](https://user-images.githubusercontent.com/62327341/77817673-6f082e80-70ff-11ea-8868-aa00580c0df8.png)
+3. setelah itu membuat sebuah folder dengan nama tekweb1800016001, dengan perintah ng new tekweb1800016001.
