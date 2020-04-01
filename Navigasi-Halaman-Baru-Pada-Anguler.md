@@ -19,7 +19,7 @@ selanjutnya pada file component html kita tadi kita tambahkan link
 agar bisa dipanggil, dan jangan lupa pada bagian bawah kita ketik (router-outlet)(/router-outlet) agar semua navigasi bisa tersinkron seperti gambar berikut
 
 ![15](https://user-images.githubusercontent.com/62327341/78153012-ce9a6d00-7464-11ea-86bb-05b0a4723f02.png)
-maka kemudoan hasil dari lik yg bisa di panggil tadi 
+sebagai contoh kita klik pratikum 1  dari hasil link yang bisa di panggil tadi 
 ![12](https://user-images.githubusercontent.com/62327341/78151871-41a2e400-7463-11ea-888b-334ca0c7fcdc.png)
 setelah kita klik link praktikum 1 maka hasilnya seperti ini
 ![16](https://user-images.githubusercontent.com/62327341/78153339-276a0580-7465-11ea-97fe-917ee78fefd0.png)
